@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>QueryLite — SQL Workbench</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="./"><span class="logo">Q</span><strong>QueryLite<span>.</span></strong></a><div class="top-meta"><span class="connection"><i></i> Embedded database</span><span id="transaction-state" class="transaction"></span><button id="import-db" class="secondary">Import</button><button id="export-db" class="secondary">Export database</button><a href="https://github.com/MurshidTaha/QueryLite" class="repo">GitHub ↗</a></div></header>
+<div class="workspace">
+<aside class="sidebar"><div class="side-header"><h2>Database explorer</h2><button id="reset" title="Reset sample database" class="icon">↻</button></div><div class="db-summary" id="db-summary"></div><div class="side-label">TABLES</div><div id="schema"></div><div class="side-label">QUERY EXAMPLES</div><div id="examples"></div><div class="side-bottom">A database engine built from scratch.<br>Stored locally in your browser.</div></aside>
+<main class="main">
+<section class="editor">
+<div class="editor-top"><div><h1>SQL workbench</h1><p>Write SQL, run queries, and explore how the engine executes them.</p></div><div class="controls"><button id="explain" class="secondary">Explain</button><button id="run" class="primary">▶ Run SQL <span class="shortcut">Ctrl+Enter</span></button></div></div>
+<div class="editor-area"><div id="line-count" aria-hidden="true"></div><textarea id="sql" aria-label="SQL editor" spellcheck="false" autocomplete="off"></textarea></div>
+<div class="editor-footer"><span>SQL subset · Multiple statements supported</span><span id="editor-count">0 characters</span></div>
+</section>
+<section class="results">
+<div class="results-top"><div class="tabs"><button data-tab="results" class="active">Results</button><button data-tab="history">History</button></div><span id="result-summary">No query run</span><button id="export-csv" class="secondary" disabled>Export CSV</button></div>
+<div id="result-content" class="result-content"><div class="empty">Run a query to display results here.</div></div>
+</section>
+</main>
+<aside class="plan-panel"><div class="side-header"><h2>Execution plan</h2><span id="plan-tag" class="pill">Ready</span></div><div id="plan-content"><div class="empty">Run a SELECT query to see the actual scan and execution plan.</div></div><div class="divider"></div><div class="side-header"><h2>Index benchmark</h2></div><p class="muted">Compare a full table scan with a hash index on the same generated dataset.</p><button id="benchmark" class="secondary full">Run benchmark</button><div id="benchmark-result"></div></aside>
+</div>
+<input id="db-file" type="file" accept=".json,application/json" hidden><div id="toast" role="status" hidden></div>
+<script type="module" src="app.js"></script>
+</body></html>
