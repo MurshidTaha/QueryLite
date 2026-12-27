@@ -37,3 +37,14 @@ The MVP is a single-process database with an intentionally restricted SQL
 grammar. It does not implement JOIN, foreign keys, disk pages, MVCC, concurrency
 control or full SQL compatibility. The browser persisted database is per-device
 and the public demo ships sample data. No fees or external dependencies.
+
+## Verified release
+
+Public workbench: https://tahagillani-querylite.static.hf.space/
+GitHub: https://github.com/MurshidTaha/QueryLite
+
+Ten automated tests and actual CLI file persistence tests passed. Browser
+tests validated transaction rollback, schema, real queries/index metrics,
+database and CSV export, snapshot restoration, persistence and responsive
+layout. Live browser also passed. Benchmark: identical results, 2,400 versus
+300 candidate rows. Case study and screenshot saved. Cost zero.

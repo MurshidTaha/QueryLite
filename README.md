@@ -65,3 +65,12 @@ mutations. No JOIN, foreign keys, WAL, disk page manager, concurrent writers,
 MVCC, network protocol, or full SQL compatibility. REAL arithmetic uses
 JavaScript floating point. Browser storage is limited by the browser quota.
 See PLAN.md and CASE_STUDY.md for design and validation details.
+
+## Live workbench
+
+https://tahagillani-querylite.static.hf.space/
+
+![QueryLite workbench and actual execution plan](docs/workbench.png)
+
+Verified public SQL execution, 2,400-to-300 index benchmark, table creation,
+indexed queries, database persistence after reload and mobile layout.

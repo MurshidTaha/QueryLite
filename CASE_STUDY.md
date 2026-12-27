@@ -45,3 +45,12 @@ the implementation easy to investigate and run without external dependencies.
 The engine intentionally lacks full SQL, JOIN, disk-page storage, WAL, concurrent
 writer control, and mature transactional durability. Its implementation is
 an educational foundation and a portfolio demonstration of database concepts.
+
+## Public release
+
+- Live workbench: https://tahagillani-querylite.static.hf.space/
+- Source: https://github.com/MurshidTaha/QueryLite
+- All ten automated tests passed; GitHub Actions run 52055047273 successful.
+- Deployed browser verified real SQL, the 87.5% candidate-scan reduction,
+  new table creation, indexed lookup, persistence and mobile layout.
+- Free Hugging Face Static Space with no paid infrastructure.
