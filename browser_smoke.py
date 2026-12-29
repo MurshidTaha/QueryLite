@@ -51,6 +51,14 @@ try:
         assert "Hello" in page.locator(".result-table").inner_text()
         page.get_by_role("button",name="Explain",exact=True).click()
         assert "Plan inspected" in page.locator("#result-summary").inner_text()
+        page.get_by_role("button",name="Schema",exact=True).click()
+        assert not page.locator(".sidebar").is_visible()
+        page.get_by_role("button",name="Schema",exact=True).click()
+        page.get_by_role("button",name="Plan",exact=True).click()
+        assert not page.locator(".plan-panel").is_visible()
+        page.get_by_role("button",name="Plan",exact=True).click()
+        page.locator("#editor-size").fill("60")
+        assert page.locator(".workspace").evaluate("el => el.style.getPropertyValue(\"--editor-height\")") == "60%"
         page.set_viewport_size({"width":390,"height":844})
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
         assert not errors,errors

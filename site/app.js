@@ -107,3 +107,9 @@ el("benchmark").onclick=()=>{
  const reduction=(1-indexed.plan.scannedRows/scan.plan.scannedRows)*100;area.append(make("p",reduction.toFixed(1)+"% fewer candidate rows on this run. Query results are identical.","muted"));
 };
 updateEditor();renderSchema();renderPlan();renderResults();if(!stored)execute();else save();
+
+for(const panel of ['schema','plan']){
+ const control=el('toggle-'+panel);
+ control.onclick=()=>{const workspace=document.querySelector('.workspace');const hidden=workspace.classList.toggle('hide-'+panel);control.setAttribute('aria-pressed',String(!hidden));};
+}
+el('editor-size').oninput=event=>document.querySelector('.workspace').style.setProperty('--editor-height',event.target.value+'%');
