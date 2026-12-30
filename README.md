@@ -77,3 +77,7 @@ indexed queries, database persistence after reload and mobile layout.
 
 ## Workbench UI revision
 A light SQL workbench with a high-contrast editor, independently scrollable results and schema, collapsible schema and execution plan panels, and adjustable editor height. The original SQL engine and persistence format are preserved. All ten database/CLI tests passed. Actual browser checks covered indexed queries, benchmark, transaction rollback, CSV and snapshot exports/import, persistence, explain, the panel toggles, editor resizing and mobile layout.
+
+## Engineering case study
+
+[Muhammad Taha’s project case study](https://tahagillani.me/projects/querylite) presents the architecture, verified results and scope of this project.
